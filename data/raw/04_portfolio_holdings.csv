@@ -1,0 +1,160 @@
+scheme_code,sector,holding_name,weight_pct
+100006,Telecom,Stock_61,3.28
+100006,Auto,Stock_40,7.87
+100006,Financial Services,Stock_130,6.19
+100006,Energy,Stock_40,0.54
+100006,Auto,Stock_115,7.83
+100006,Capital Goods,Stock_165,6.62
+100006,FMCG,Stock_124,7.2
+100006,FMCG,Stock_43,4.52
+100006,IT,Stock_24,4.64
+100006,Healthcare,Stock_155,1.79
+100006,FMCG,Stock_23,0.64
+100006,Capital Goods,Stock_113,3.86
+100015,Metals,Stock_124,2.12
+100015,IT,Stock_107,7.0
+100015,Metals,Stock_19,9.36
+100015,Auto,Stock_68,6.28
+100015,Capital Goods,Stock_23,6.89
+100015,Healthcare,Stock_168,1.45
+100015,Telecom,Stock_26,3.03
+100015,Metals,Stock_3,9.37
+100022,Auto,Stock_197,9.13
+100022,Metals,Stock_123,7.83
+100022,Infrastructure,Stock_128,3.51
+100022,Healthcare,Stock_80,3.62
+100022,Energy,Stock_125,1.76
+100022,Healthcare,Stock_77,4.52
+100022,Healthcare,Stock_5,1.99
+100022,Healthcare,Stock_33,4.83
+100022,Healthcare,Stock_7,6.9
+100022,Telecom,Stock_113,0.83
+100019,Telecom,Stock_61,1.91
+100019,Healthcare,Stock_79,9.31
+100019,Energy,Stock_37,3.37
+100019,FMCG,Stock_145,5.08
+100019,Financial Services,Stock_9,1.96
+100019,Healthcare,Stock_187,1.43
+100019,Capital Goods,Stock_127,7.63
+100019,FMCG,Stock_53,7.03
+100019,Metals,Stock_34,3.06
+100031,Healthcare,Stock_13,2.43
+100031,Capital Goods,Stock_1,8.83
+100031,IT,Stock_36,8.41
+100031,IT,Stock_42,5.69
+100031,Metals,Stock_62,7.03
+100031,Telecom,Stock_180,9.5
+100031,IT,Stock_107,8.57
+100031,Capital Goods,Stock_187,5.21
+100031,Metals,Stock_64,0.63
+100031,Auto,Stock_41,6.11
+100031,FMCG,Stock_72,3.49
+100031,Metals,Stock_138,6.23
+100031,FMCG,Stock_66,9.16
+100008,Financial Services,Stock_141,0.51
+100008,Metals,Stock_5,6.71
+100008,Infrastructure,Stock_83,8.06
+100008,FMCG,Stock_35,0.62
+100008,Infrastructure,Stock_78,7.12
+100008,FMCG,Stock_194,8.45
+100008,Financial Services,Stock_97,7.82
+100008,FMCG,Stock_14,5.65
+100008,Metals,Stock_184,4.07
+100008,Energy,Stock_192,2.49
+100029,IT,Stock_129,8.67
+100029,Auto,Stock_87,7.7
+100029,Healthcare,Stock_106,7.21
+100029,IT,Stock_50,2.08
+100029,Auto,Stock_2,6.92
+100029,Telecom,Stock_76,2.53
+100029,Auto,Stock_130,9.12
+100029,IT,Stock_26,7.78
+100029,Metals,Stock_109,7.97
+100029,Metals,Stock_144,4.97
+100028,Metals,Stock_133,1.43
+100028,IT,Stock_30,6.21
+100028,IT,Stock_173,6.44
+100028,Telecom,Stock_8,9.23
+100028,Capital Goods,Stock_28,2.59
+100028,FMCG,Stock_195,7.44
+100028,FMCG,Stock_187,7.76
+100028,Infrastructure,Stock_130,3.06
+100028,Telecom,Stock_66,9.03
+100002,Infrastructure,Stock_57,3.86
+100002,Healthcare,Stock_88,3.44
+100002,Energy,Stock_88,0.59
+100002,Infrastructure,Stock_1,8.99
+100002,FMCG,Stock_27,4.55
+100002,Auto,Stock_89,1.17
+100002,Healthcare,Stock_104,1.31
+100002,Energy,Stock_10,1.97
+100002,IT,Stock_47,0.6
+100002,Healthcare,Stock_24,1.61
+100002,Capital Goods,Stock_57,8.42
+100018,Telecom,Stock_22,4.85
+100018,Metals,Stock_169,5.51
+100018,Energy,Stock_42,7.12
+100018,FMCG,Stock_136,3.76
+100018,Capital Goods,Stock_10,0.57
+100018,Healthcare,Stock_165,3.39
+100018,Infrastructure,Stock_28,5.17
+100018,Energy,Stock_184,0.58
+100018,Financial Services,Stock_12,4.25
+100018,Telecom,Stock_135,4.78
+100012,Infrastructure,Stock_59,3.56
+100012,Financial Services,Stock_89,3.56
+100012,Healthcare,Stock_58,7.62
+100012,FMCG,Stock_83,7.2
+100012,Healthcare,Stock_28,5.55
+100012,IT,Stock_71,5.35
+100012,Healthcare,Stock_1,9.08
+100012,IT,Stock_167,7.94
+100012,Capital Goods,Stock_176,1.82
+100012,Infrastructure,Stock_81,3.36
+100012,Auto,Stock_166,2.2
+100012,Infrastructure,Stock_49,6.68
+100012,Energy,Stock_82,7.09
+100011,FMCG,Stock_54,6.45
+100011,Auto,Stock_174,5.99
+100011,Infrastructure,Stock_43,0.94
+100011,Healthcare,Stock_9,1.3
+100011,Metals,Stock_116,3.63
+100011,Healthcare,Stock_49,2.47
+100011,IT,Stock_189,1.57
+100011,Metals,Stock_61,4.74
+100030,Financial Services,Stock_71,1.39
+100030,Capital Goods,Stock_86,6.16
+100030,Metals,Stock_11,6.36
+100030,Infrastructure,Stock_179,4.29
+100030,Telecom,Stock_101,6.81
+100030,FMCG,Stock_21,5.1
+100030,Auto,Stock_85,2.82
+100030,Energy,Stock_12,0.58
+100030,Healthcare,Stock_99,0.52
+100030,FMCG,Stock_4,6.84
+100030,Auto,Stock_56,6.74
+100030,Auto,Stock_104,1.03
+100030,Financial Services,Stock_9,7.73
+100024,Energy,Stock_143,6.47
+100024,Infrastructure,Stock_141,7.16
+100024,FMCG,Stock_145,7.14
+100024,Metals,Stock_15,1.07
+100024,IT,Stock_72,5.25
+100024,Capital Goods,Stock_152,3.51
+100024,Telecom,Stock_55,7.53
+100024,Metals,Stock_50,7.89
+100024,Financial Services,Stock_36,3.74
+100024,Telecom,Stock_80,3.2
+100024,Healthcare,Stock_1,2.62
+100024,Telecom,Stock_68,3.32
+100004,Telecom,Stock_195,4.0
+100004,Financial Services,Stock_161,8.88
+100004,Financial Services,Stock_8,9.34
+100004,Telecom,Stock_149,3.34
+100004,Capital Goods,Stock_83,3.26
+100004,Metals,Stock_20,4.2
+100004,Infrastructure,Stock_91,8.73
+100004,Healthcare,Stock_115,9.2
+100004,Infrastructure,Stock_24,2.69
+100004,Financial Services,Stock_167,4.32
+100004,Healthcare,Stock_21,3.12

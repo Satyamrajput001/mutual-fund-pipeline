@@ -1,0 +1,48 @@
+scheme_code,scheme_name,fund_house,category,sub_category,plan_type,option_type,risk_grade,isin,aum_cr,expense_ratio,launch_date
+100000.0,HDFC Advantage Fund - Regular Plan - Growth,HDFC Mutual Fund,Equity,Small Cap,Regular,Growth,High,INF281K01C56,34263.23,1.99,2023-09-13
+100001.0,Nippon Growth Fund - Direct Plan - Growth,Nippon India Mutual Fund,Debt,Corporate Bond Fund,Direct,Growth,Very High,INF802K01R45,19981.47,0.65,2020-10-08
+100002.0,HDFC Opportunities Fund - Regular Plan - Growth,HDFC Mutual Fund,Equity,Large & Mid Cap,Regular,Growth,Moderately High,INF248K01U72,43682.88,2.24,2011-10-18
+100003.0,Kotak Advantage Fund - Direct Plan - Growth,Kotak Mahindra Mutual Fund,Equity,Small Cap,Direct,Growth,Low,INF591K01D76,33527.06,2.42,2018-02-03
+100004.0,Axis Value Fund - Direct Plan - IDCW,Axis Mutual Fund,Equity,Large Cap,Direct,IDCW,Low to Moderate,INF516K01D71,10249.58,1.71,2014-02-12
+100005.0,UTI Opportunities Fund - Regular Plan - Growth,,Hybrid,Balanced Advantage Fund,Regular,Growth,Low to Moderate,INF790K01V48,17467.15,0.79,2020-06-04
+100006.0,SBI Advantage Fund - Direct Plan - IDCW,SBI Mutual Fund,Equity,ELSS,Direct,IDCW,Low,INF816K01U79,31747.18,1.97,2017-09-28
+100007.0,Nippon Opportunities Fund - Direct Plan - Growth,Nippon India Mutual Fund,Debt,Liquid Fund,Direct,Growth,Low,INF495K01S68,25457.36,1.94,2014-01-11
+100008.0,Nippon Advantage Fund - Regular Plan - IDCW,Nippon India Mutual Fund,Debt,Liquid Fund,Regular,IDCW,Low to Moderate,INF641K01A40,-100.0,1.08,2013-05-16
+100009.0,UTI Focused Fund - Direct Plan - IDCW,UTI Mutual Fund,Equity,ELSS,Direct,IDCW,Low to Moderate,INF924K01H48,25088.6,1.98,2017-09-08
+,UTI Advantage Fund - Regular Plan - Growth,UTI Mutual Fund,Equity,Small Cap,Regular,Growth,Low to Moderate,INF400K01A19,32520.05,1.21,2006-09-23
+100011.0,Kotak Growth Fund - Direct Plan - Growth,Kotak Mahindra Mutual Fund,Debt,Short Duration Fund,Direct,Growth,High,INF545K01L24,13602.97,1.61,2012-04-21
+100012.0,Nippon Value Fund - Direct Plan - Growth,Nippon India Mutual Fund,Equity,Small Cap,Direct,Growth,Very High,INF429K01X54,12000.85,2.43,2018-05-30
+100013.0,ICICI Advantage Fund - Direct Plan - IDCW,ICICI Prudential Mutual Fund,Debt,Short Duration Fund,Direct,IDCW,Low to Moderate,INF171K01C49,20537.14,0.59,2022-04-20
+100014.0,Kotak Value Fund - Direct Plan - Growth,Kotak Mahindra Mutual Fund,Debt,Corporate Bond Fund,Direct,Growth,Very High,INF117K01U53,19472.58,1.61,2018-10-16
+100015.0,SBI Opportunities Fund - Direct Plan - IDCW,SBI Mutual Fund,Debt,Corporate Bond Fund,Direct,IDCW,Moderate,INF807K01A25,14877.26,0.45,2014-06-20
+100016.0,Kotak Growth Fund - Direct Plan - Growth,Kotak Mahindra Mutual Fund,Debt,Short Duration Fund,Direct,Growth,Very High,INF989K01P49,26611.65,0.15,2011-08-26
+100017.0,SBI Focused Fund - Regular Plan - Growth,SBI Mutual Fund,Debt,Banking and PSU Fund,Regular,Growth,Low,INF347K01M69,42205.3,1.47,2014-05-28
+100018.0,Nippon Opportunities Fund - Direct Plan - IDCW,Nippon India Mutual Fund,Equity,Large & Mid Cap,Direct,IDCW,Moderately High,INF863K01L35,37191.82,2.25,2005-06-01
+100019.0,Nippon Growth Fund - Direct Plan - IDCW,Nippon India Mutual Fund,Debt,Banking and PSU Fund,Direct,IDCW,High,INF206K01G31,32728.41,1.94,2017-08-21
+100020.0,ICICI Growth Fund - Direct Plan - Growth,ICICI Prudential Mutual Fund,Solution Oriented,Children's Fund,Direct,Growth,Low,INF226K01P58,37349.05,2.04,2012-02-10
+100021.0,UTI Value Fund - Direct Plan - IDCW,UTI Mutual Fund,Other,FoF Domestic,Direct,IDCW,Moderately High,INF914K01G98,7449.12,0.21,2022-12-10
+100022.0,ICICI Opportunities Fund - Regular Plan - Growth,ICICI Prudential Mutual Fund,Other,Index Fund,Regular,Growth,High,INF860K01X29,23372.68,0.86,2022-02-15
+100023.0,HDFC Advantage Fund - Direct Plan - IDCW,HDFC Mutual Fund,Debt,Banking and PSU Fund,Direct,IDCW,Low,INF762K01T43,42159.75,0.68,2010-01-12
+100024.0,HDFC Growth Fund - Direct Plan - IDCW,HDFC Mutual Fund,Hybrid,Arbitrage Fund,Direct,IDCW,Low to Moderate,INF430K01Q74,8879.74,0.84,2021-10-05
+100025.0,UTI Advantage Fund - Regular Plan - Growth,UTI Mutual Fund,Other,FoF Domestic,Regular,Growth,Low,INF940K01A25,5975.41,1.73,2009-05-27
+100026.0,UTI Growth Fund - Regular Plan - IDCW,UTI Mutual Fund,Debt,Short Duration Fund,Regular,IDCW,Moderately High,INF474K01E86,32207.55,1.87,2020-05-30
+100027.0,Aditya Growth Fund - Regular Plan - Growth,Aditya Birla Sun Life Mutual Fund,Equity,Flexi Cap,Regular,Growth,Moderate,INF974K01H21,29845.75,2.39,2014-05-14
+100028.0,Nippon Value Fund - Direct Plan - IDCW,Nippon India Mutual Fund,Solution Oriented,Retirement Fund,Direct,IDCW,Moderately High,INF233K01R84,6358.26,1.11,2007-01-12
+100029.0,HDFC Focused Fund - Regular Plan - IDCW,HDFC Mutual Fund,Debt,Liquid Fund,Regular,IDCW,High,INF488K01M66,851.76,0.36,2020-01-16
+100030.0,ICICI Focused Fund - Direct Plan - Growth,ICICI Prudential Mutual Fund,Hybrid,Balanced Advantage Fund,Direct,Growth,Moderately High,INF787K01Q93,27159.67,1.09,2021-08-19
+100031.0,HDFC Value Fund - Regular Plan - IDCW,HDFC Mutual Fund,Equity,Large Cap,Regular,IDCW,Very High,INF346K01L57,10687.97,1.89,2009-10-01
+100032.0,Aditya Focused Fund - Direct Plan - Growth,Aditya Birla Sun Life Mutual Fund,Equity,Large & Mid Cap,Direct,Growth,Moderately High,INF421K01D27,13999.54,0.45,2020-10-21
+100033.0,UTI Focused Fund - Direct Plan - IDCW,UTI Mutual Fund,Equity,Large Cap,Direct,IDCW,Low,INF509K01C58,2540.02,0.52,2005-05-29
+100034.0,Aditya Growth Fund - Regular Plan - IDCW,Aditya Birla Sun Life Mutual Fund,Debt,Corporate Bond Fund,Regular,IDCW,Moderate,INF844K01H97,39381.47,2.14,2014-09-02
+100035.0,Nippon Growth Fund - Direct Plan - Growth,Nippon India Mutual Fund,Equity,Large & Mid Cap,Direct,Growth,Low to Moderate,INF677K01P94,2263.97,1.0,2012-12-23
+100036.0,UTI Opportunities Fund - Regular Plan - Growth,UTI Mutual Fund,Equity,Large Cap,Regular,Growth,Low,INF463K01Y71,37968.69,2.27,2006-11-25
+100037.0,SBI Focused Fund - Regular Plan - IDCW,SBI Mutual Fund,Hybrid,Balanced Advantage Fund,Regular,IDCW,Moderately High,INF654K01U75,24146.26,1.33,2007-07-31
+100038.0,UTI Focused Fund - Direct Plan - IDCW,UTI Mutual Fund,Debt,Short Duration Fund,Direct,IDCW,Moderately High,INF324K01G15,21530.58,1.1,2007-09-06
+100039.0,Nippon Value Fund - Direct Plan - IDCW,Nippon India Mutual Fund,Equity,Flexi Cap,Direct,IDCW,Low to Moderate,INF490K01K26,13394.6,2.38,2018-02-22
+118632.0,Nippon India Large Cap Fund - Direct Plan - IDCW,Nippon India Mutual Fund,Solution Oriented,Children's Fund,Direct,IDCW,Low to Moderate,INF513K01N95,29383.8,2.03,2021-04-06
+119092.0,Axis Bluechip Fund - Regular Plan - Growth,Axis Mutual Fund,Debt,Short Duration Fund,Regular,Growth,Low to Moderate,INF258K01T13,31281.18,2.17,2008-11-17
+119551.0,Aditya Birla Sun Life Banking & PSU Debt Fund - Regular Plan - IDCW,Aditya Birla Sun Life Mutual Fund,Equity,Large & Mid Cap,Regular,IDCW,Low,INF659K01T61,42120.5,0.43,2006-08-15
+120503.0,Axis Bluechip Fund - Regular Plan - Growth,Axis Mutual Fund,Other,Index Fund,Regular,Growth,Moderately High,INF500K01U98,42573.92,0.71,2020-03-28
+120841.0,Kotak Bluechip Fund - Direct Plan - IDCW,Kotak Mahindra Mutual Fund,Debt,Liquid Fund,Direct,IDCW,Moderately High,INF250K01E21,25780.75,1.22,2015-10-30
+125497.0,HDFC Top 100 Fund - Regular Plan - IDCW,HDFC Mutual Fund,Debt,Corporate Bond Fund,Regular,IDCW,High,INF565K01M30,41909.07,0.39,2016-06-29
+100000.0,HDFC Advantage Fund - Regular Plan - Growth,HDFC Mutual Fund,Equity,Small Cap,Regular,Growth,High,INF281K01C56,34263.23,1.99,2023-09-13
